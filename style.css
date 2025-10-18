@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+/* Header */
+header{
+    background-image:  linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(images/banner.jpg);
+    height: 600px;
+    color: white;
+}
+
+.topo{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.topo p span{
+    color: #5CA5E9;
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    padding: 5px;
+    gap: 10px;
+}
+
+.menu:hover{
+    background-color: #ffffff;
+    transform: scale(1.1);
+    border-radius: 5px; 
+    color: black;
+     cursor: pointer;
+}
+
+.conteudo-centro{
+    text-align: center;
+    font-size: 18px;
+    padding-top: 150px;
+    padding-right: 280px;
+    padding-left: 280px;
+}
+
+.conteudo-centro h1{
+    padding-bottom: 20px;
+}
+
+.conteudo-centro p{
+    padding-bottom: 40px;
+}
+
+.botao{
+    background-color: #5CA5E9;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.botao:hover{
+    background-color: #ffffff;
+    color:black;
+}
+
+/*Sessão 1*/
+
+section{
+    padding: 60px 100px;
+    display: flex;
+    gap: 30px;
+}
+
+section img{
+    border-radius: 350px;
+}
+
+section h3{
+    padding-bottom: 20px;
+    font-size: 20px;
+}
+section p{
+    padding-bottom: 40px;
+    color: #888888;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+section a{
+    background-color: #5CA5E9;
+    padding: 10px;
+    color: #ffffff;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+section a:hover{
+    background-color: #444647;
+    
+}
+
+/*Sessão 2*/
+
+.sessao-2{
+    background-color: #5CA5E9;
+    color: #ffffff;
+}
+
+.sessao-2 p{
+    color: #ffffff;
+}
+
+.sessao-2 .botao-pequeno{
+    background-color: white;
+    color: #5CA5E9;
+}
+
+.sessao-2 .botao-pequeno:hover{
+    background-color: #444647;
+    color: #ffffff;
+}
+
+/* Sessão 3 */
+
+.sessao-3{
+    background-color: #f7f7f7;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.sessao-3 ul{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+}
+
+/*Rodapé*/
+
+footer{
+    text-align: center;
+    padding: 40px 0;
+}
+
+footer ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+    list-style-type: none;
+    padding-bottom: 10px;
+}
+
+footer a{
+    color: #444647;
+    font-size: 25px;
+    padding: 10px;
+    border: 2px solid rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+}
+
+
+footer p{
+    font-size: 10px;
+    padding-top: 15px;
+}
